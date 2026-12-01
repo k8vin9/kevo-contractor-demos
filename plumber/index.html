@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbor Line Plumbing (Demo, fictional business) | Residential plumbing, Baltimore</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Portfolio demo website for Harbor Line Plumbing, a fictional plumbing company. Not a real business.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--display:"DM Serif Display",Georgia,serif;--display-w:400;--body:"Public Sans",system-ui,sans-serif;--h-ls:-.005em;--brand-ls:0;
+ --bg:#f5f2eb;--surface:#ede8dd;--surface-2:#e7e1d3;--ink:#16211e;--muted:#56615c;--line:#d8d1c2;--field-line:#c8c0ae;
+ --accent:#1f5c4a;--accent-ink:#1f5c4a;--on-accent:#fff;--accent-on-dark:#8fd1b5;--star:#c48a1d;
+ --dark:#14231f;--on-dark:#eef0ea;--on-dark-muted:#9fada6;--header-bg:#f5f2eb;--header-ink:#16211e;--muted-on-header:#6d756f;
+ --radius:999px;--radius-lg:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.demo-ribbon{background:#111;color:#e9e6df;font-size:13px;letter-spacing:.01em;text-align:center;padding:8px 16px}
+.demo-ribbon strong{color:#fff;font-weight:600}
+header.site{position:sticky;top:0;z-index:20;background:var(--header-bg);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{font-family:var(--display);font-size:21px;font-weight:var(--display-w);letter-spacing:var(--brand-ls);line-height:1.05;color:var(--header-ink)}
+.brand small{display:block;font-family:var(--body);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-on-header);font-weight:500}
+nav.main{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--header-ink)}
+nav.main a{text-decoration:none;opacity:.85}
+nav.main a:hover{opacity:1}
+.head-cta{display:flex;align-items:center;gap:18px}
+.phone{font-weight:600;text-decoration:none;color:var(--header-ink);font-size:15px;white-space:nowrap}
+.phone span{display:block;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--body);font-weight:600;font-size:15px;padding:14px 22px;border-radius:var(--radius);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{filter:brightness(.95)}
+.btn-ghost{border-color:currentColor;background:transparent}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink)}
+h1,h2,h3{font-family:var(--display);font-weight:var(--display-w);letter-spacing:var(--h-ls);line-height:1.08}
+h2{font-size:clamp(30px,3.6vw,44px);margin:10px 0 16px}
+h3{font-size:21px;line-height:1.25}
+.lede{font-size:18.5px;color:var(--muted);max-width:620px}
+section{padding:96px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:44px}
+.section-head .lede{max-width:460px}
+/* trust */
+.trust{border-bottom:1px solid var(--line);background:var(--surface)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{padding:26px 24px;border-left:1px solid var(--line)}
+.trust div:first-child{border-left:0;padding-left:0}
+.trust b{display:block;font-family:var(--display);font-weight:var(--display-w);font-size:22px;letter-spacing:var(--h-ls)}
+.trust span{font-size:14px;color:var(--muted)}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
+.svc{background:var(--bg);padding:32px 30px 30px;display:flex;flex-direction:column;gap:10px}
+.svc .num{font-size:13px;font-weight:600;color:var(--accent-ink);letter-spacing:.08em}
+.svc p{color:var(--muted);font-size:15.5px}
+.svc .price{margin-top:auto;padding-top:14px;font-size:14px;font-weight:600;border-top:1px dashed var(--line)}
+/* split */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-lg)}
+.steps{list-style:none;margin-top:28px;display:grid;gap:22px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:16px;counter-increment:s}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--display);font-weight:var(--display-w);font-size:18px;color:var(--accent-ink);border-top:2px solid var(--accent);padding-top:6px}
+.steps b{display:block;font-size:17px;margin-bottom:2px}
+.steps p{color:var(--muted);font-size:15.5px}
+/* receptionist */
+.ai{background:var(--dark);color:var(--on-dark)}
+.ai .split{grid-template-columns:1fr 440px}
+.ai .lede{color:var(--on-dark-muted)}
+.ai .eyebrow{color:var(--accent-on-dark)}
+.ai ul{list-style:none;margin-top:26px;display:grid;gap:14px}
+.ai ul li{padding-left:28px;position:relative;font-size:16px;color:var(--on-dark)}
+.ai ul li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:2px;background:var(--accent-on-dark)}
+.chat{background:#fff;color:#1b1b1b;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);font-size:14.5px}
+.chat-top{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid #ececec}
+.chat-top .av{width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:700;font-size:13px}
+.chat-top b{display:block;font-size:14.5px}
+.chat-top small{color:#6b6b6b;font-size:12px}
+.demo-tag{margin-left:auto;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:#fff3c4;color:#6b4e00;border:1px solid #ecd27a;padding:4px 8px;border-radius:4px}
+.chat-body{padding:18px;display:flex;flex-direction:column;gap:10px;background:#fafaf8}
+.msg{max-width:84%;padding:10px 13px;border-radius:14px;line-height:1.45}
+.msg.bot{background:#fff;border:1px solid #e8e8e4;border-bottom-left-radius:4px}
+.msg.user{background:var(--accent);color:var(--on-accent);margin-left:auto;border-bottom-right-radius:4px}
+.msg.sys{max-width:100%;align-self:center;font-size:12px;color:#777;background:none;padding:2px}
+.chat-foot{display:flex;gap:8px;padding:12px 14px;border-top:1px solid #ececec}
+.chat-foot input{flex:1;border:1px solid #ddd;border-radius:999px;padding:9px 14px;font:inherit;font-size:14px;background:#f4f4f2}
+.chat-foot button{border:0;background:#cfcfcf;color:#fff;border-radius:999px;padding:0 14px;font-weight:600;font:inherit;font-size:13px}
+.chat-note{font-size:12px;color:#777;padding:0 18px 14px;background:#fff}
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;display:flex;flex-direction:column;gap:14px;background:var(--surface)}
+.review .top{display:flex;justify-content:space-between;align-items:center}
+.stars{color:var(--star);letter-spacing:2px;font-size:15px}
+.sample{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 7px;border-radius:4px}
+.review p{font-size:16px}
+.review .who{margin-top:auto;font-size:14px;color:var(--muted)}
+.review .who b{color:var(--ink);font-weight:600}
+.reviews-note{margin-top:18px;font-size:13.5px;color:var(--muted)}
+/* area */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.towns{columns:2;column-gap:32px;list-style:none;margin-top:24px}
+.towns li{padding:11px 0;border-bottom:1px solid var(--line);break-inside:avoid;display:flex;justify-content:space-between;font-size:16px}
+.towns li span{color:var(--muted);font-size:14px}
+.area img{border-radius:var(--radius-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.area-note{margin-top:20px;font-size:15px;color:var(--muted)}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1.5fr;gap:64px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:600;font-size:17.5px;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:24px;line-height:1;color:var(--accent-ink)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);font-size:16px;max-width:640px}
+/* quote */
+.quote{background:var(--surface-2)}
+.quote-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}
+.contact-list{list-style:none;margin-top:26px;display:grid;gap:16px;font-size:16px}
+.contact-list b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+form.q{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius-lg);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+form.q .full{grid-column:1/-1}
+form.q label{display:grid;gap:6px;font-size:13.5px;font-weight:600}
+form.q input,form.q select,form.q textarea{font:inherit;font-size:15.5px;font-weight:400;padding:12px 14px;border:1px solid var(--field-line);border-radius:calc(var(--radius) - 2px);background:#fff;color:var(--ink)}
+form.q textarea{min-height:110px;resize:vertical}
+.form-note{grid-column:1/-1;font-size:13px;color:var(--muted);background:var(--surface);border-left:3px solid var(--accent);padding:10px 12px}
+/* footer */
+footer{background:var(--dark);color:var(--on-dark-muted);padding:64px 0 40px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1.4fr;gap:48px}
+footer h4{color:var(--on-dark);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px;font-family:var(--body)}
+footer .brand b{color:var(--on-dark)}
+footer .brand small{color:var(--on-dark-muted)}
+footer ul{list-style:none;display:grid;gap:6px}
+footer .credits a{color:var(--on-dark)}
+footer .legal{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:24px;font-size:13px}
+.launcher{position:fixed;right:22px;bottom:22px;z-index:30;display:flex;align-items:center;gap:10px;background:var(--dark);color:#fff;padding:12px 18px 12px 14px;border-radius:999px;font-weight:600;font-size:14px;box-shadow:0 12px 30px -8px rgba(0,0,0,.4);text-decoration:none}
+.launcher i{width:10px;height:10px;border-radius:50%;background:#3ecf6e;box-shadow:0 0 0 3px rgba(62,207,110,.25)}
+.launcher em{font-style:normal;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:#fff3c4;color:#6b4e00;padding:2px 6px;border-radius:3px}
+@media (max-width:960px){
+ nav.main{display:none}
+ .trust .wrap{grid-template-columns:1fr 1fr}
+ .trust div{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+ .trust div:nth-child(-n+2){border-top:0}
+ .svc-grid,.reviews{grid-template-columns:1fr}
+ .split,.ai .split,.area,.faq,.quote-grid,footer .cols{grid-template-columns:1fr;gap:40px}
+ .section-head{flex-direction:column;align-items:start;gap:8px}
+ section{padding:72px 0}
+}
+@media (max-width:600px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ header.site .wrap{height:64px}
+ .phone{display:none}
+ .head-cta .btn{padding:10px 14px;font-size:14px}
+ .brand b{font-size:18px}
+ .brand small{display:none}
+ form.q{grid-template-columns:1fr;padding:22px}
+ .towns{columns:1}
+ footer .legal{flex-direction:column}
+ .launcher span{display:none}
+}
+
+
+.btn{border-radius:999px}
+.hero{padding:56px 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
+.hero h1{font-size:clamp(46px,6vw,84px);line-height:1.0;margin:18px 0 22px}
+.hero h1 i{color:var(--accent)}
+.hero p{font-size:19px;color:var(--muted);max-width:540px}
+.hero .ctas{display:flex;gap:12px;margin:34px 0 56px;flex-wrap:wrap}
+.hero .btn-ghost{color:var(--ink);border-color:var(--ink)}
+.hero .fig img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:220px 220px 0 0}
+.emerg{background:var(--accent);color:#fff}
+.emerg .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:20px;padding-bottom:20px;font-size:16px}
+.emerg b{font-family:var(--display);font-weight:400;font-size:22px;margin-right:12px}
+.emerg a{color:#fff;font-weight:700;white-space:nowrap}
+.trust{background:var(--bg)}
+.svc-grid{background:var(--line)}
+.split img{border-radius:10px}
+form.q input,form.q select,form.q textarea{border-radius:8px}
+@media (max-width:960px){.hero .wrap{grid-template-columns:1fr;gap:0}.hero .ctas{margin-bottom:36px}.emerg .wrap{flex-direction:column;align-items:flex-start;gap:8px}}
+@media (max-width:600px){.hero{padding-top:36px}.hero p{font-size:17px}.hero .fig img{aspect-ratio:4/3.6;border-radius:160px 160px 0 0}}
+</style></head>
+<body>
+<div class="demo-ribbon"><strong>Portfolio demo.</strong> Harbor Line Plumbing is a fictional business made up to show web design work. It is not a real company, the phone number is not in service, and the forms send nothing.</div>
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f5c4a"/><path d="M9 12h9a4 4 0 0 1 4 4v9" fill="none" stroke="#f5f2eb" stroke-width="3.2"/><path d="M17.5 27.5c2.5 0 4.5-1.6 4.5-4" fill="none" stroke="#8fd1b5" stroke-width="0"/><circle cx="22" cy="26.5" r="1.8" fill="#8fd1b5"/></svg><div><b>Harbor Line Plumbing</b><small>Baltimore · since 1998 (fictional)</small></div></a>
+  <nav class="main"><a href="#services">Services</a><a href="#process">How we work</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a></nav>
+  <div class="head-cta"><a class="phone" href="#quote"><span>Answered 24/7</span>(410) 555-0119</a><a class="btn btn-primary" href="#quote">Get a quote</a></div>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div><span class="eyebrow">Residential plumbing · Baltimore City & County</span>
+<h1>Plumbing done neatly, by people who <i>pick up</i>.</h1>
+<p>Leaks, water heaters, drains and old-house repiping. Upfront prices, drop cloths and shoe covers on every visit, and a real person (or our receptionist) on the phone at 2 AM.</p>
+<div class="ctas"><a class="btn btn-primary" href="#quote">Get a quote</a><a class="btn btn-ghost" href="#services">See services & prices</a></div></div>
+<div class="fig"><img src="https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Plumber fitting a pipe with professional tools"></div>
+</div></section>
+<div class="emerg"><div class="wrap"><span><b>Leak right now?</b> Shut off the main valve (usually where the water line enters the basement), then call us.</span><a href="#receptionist">On-call plumber 24/7 →</a></div></div>
+<div class="trust"><div class="wrap"><div><b>Upfront</b><span>Price agreed before work starts</span></div><div><b>Clean</b><span>Shoe covers & drop cloths, every visit</span></div><div><b>2-year</b><span>Warranty on parts and labor</span></div><div><b>Old homes</b><span>Rowhouse & cast-iron specialists</span></div></div></div>
+<section id="services"><div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">Services</span><h2>From a dripping tap to a full repipe.</h2></div><p class="lede">Baltimore housing is old, so a lot of our work is galvanized and cast-iron pipe that’s reached the end of its life.</p></div>
+  <div class="svc-grid"><div class="svc"><span class="num">01</span><h3>Leak detection & repair</h3><p>Pinhole leaks, failed shutoffs and slab leaks found with thermal imaging and acoustic gear, not by opening walls at random.</p><div class="price">Most repairs: $225–$700</div></div><div class="svc"><span class="num">02</span><h3>Water heaters</h3><p>Tank and tankless installs, permit included. Most tank replacements are done the same day you call.</p><div class="price">Installed: $1,650–$3,400</div></div><div class="svc"><span class="num">03</span><h3>Drain cleaning</h3><p>Kitchen, bath and main lines cleared with a cable or hydro-jet, with a camera inspection when it keeps coming back.</p><div class="price">From $189</div></div><div class="svc"><span class="num">04</span><h3>Sewer line camera</h3><p>We record the video and give you the file, so you can get a second opinion before any digging.</p><div class="price">$249 with recording</div></div><div class="svc"><span class="num">05</span><h3>Repiping</h3><p>Galvanized and polybutylene swapped for PEX or copper, usually in 2–4 days with drywall patched at the end.</p><div class="price">Quoted on site</div></div><div class="svc"><span class="num">06</span><h3>Fixtures & disposals</h3><p>Toilets, faucets, shower valves and garbage disposals. Bring your own fixture or we’ll source one.</p><div class="price">From $165</div></div></div>
+</div></section>
+<section id="process" style="padding-top:0"><div class="wrap split">
+  <img src="https://images.pexels.com/photos/7220892/pexels-photo-7220892.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Hands adjusting a pipe under a kitchen sink" loading="lazy">
+  <div><span class="eyebrow">How we work</span><h2>We treat your house like it’s ours.</h2><p class="lede">Plumbing is messy work. The visit shouldn’t be.</p><ol class="steps"><li><div><b>A text with the plumber’s name and photo</b><p>So you know who’s at the door before they knock.</p></div></li><li><div><b>Drop cloths down first</b><p>Shoe covers on, floors covered from the door to the work area.</p></div></li><li><div><b>Price on paper, then work</b><p>You approve a flat price. If we find something else, we stop and ask.</p></div></li><li><div><b>Cleaned up and tested</b><p>We run the water, check every joint, and leave the space cleaner than we found it.</p></div></li></ol></div>
+</div></section>
+<section class="ai" id="receptionist"><div class="wrap split">
+  <div><span class="eyebrow">AI receptionist · demo feature</span><h2>A water heater doesn’t wait for business hours.</h2><p class="lede">Half of emergency plumbing calls come after 6 PM. The AI receptionist answers each one, tells callers how to stop the damage, and dispatches the on-call plumber.</p><ul><li>Talks callers through shutting off water or gas right away</li><li>Explains the after-hours fee before booking, so there are no surprises</li><li>Pages the on-call plumber with the address and a summary</li><li>Handles routine bookings and quote requests overnight</li></ul></div>
+  <div class="chat" role="img" aria-label="Demo: scripted sample conversation with an AI receptionist">
+  <div class="chat-top"><div class="av">HL</div><div><b>Harbor Line Plumbing</b><small>AI receptionist · replies instantly</small></div><span class="demo-tag">Demo</span></div>
+  <div class="chat-body"><div class="msg sys">Thursday, 11:08 PM</div><div class="msg user">water heater in the basement is leaking from the bottom, there’s a puddle spreading</div><div class="msg bot">Let’s stop it first. On the cold-water pipe going into the top of the heater there’s a valve. Turn it clockwise until it stops. Is it a gas or electric heater?</div><div class="msg user">ok turned it. gas I think, there’s a little knob</div><div class="msg bot">Good. Turn that knob to “Pilot” or “Vacation.” Then move anything you care about away from the water. Can you tell me your ZIP code?</div><div class="msg user">21224</div><div class="msg bot">Canton, you’re in our area. Our on-call plumber can be there between 7 and 9 AM tomorrow, or tonight with a $95 after-hours fee. Which do you prefer?</div><div class="msg user">tomorrow morning is fine now that it stopped</div><div class="msg bot">Booked for 7–9 AM. You’ll get a text with your plumber’s name and photo. If the leak starts again, reply here and I’ll page them right away.</div></div>
+  <div class="chat-note">Scripted sample conversation for a portfolio demo. No real AI or customer data.</div>
+  <div class="chat-foot"><input disabled placeholder="Type a message (demo only)"><button disabled>Send</button></div>
+</div>
+</div></section>
+<section id="reviews"><div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">What customers say</span><h2>The neighbors talk.</h2></div><p class="lede">These are sample reviews written for this demo. They are not from real customers.</p></div>
+  <div class="reviews"><div class="review"><div class="top"><span class="stars" aria-label="5 out of 5">★★★★★</span><span class="sample">Sample review</span></div><p>“Leaking water heater at 11 PM. Their system told me exactly which valve to shut, and the plumber had a new heater in by noon the next day.”</p><div class="who"><b>Theo B.</b> · Canton</div></div><div class="review"><div class="top"><span class="stars" aria-label="5 out of 5">★★★★★</span><span class="sample">Sample review</span></div><p>“They put down drop cloths from my front door to the bathroom. In a rowhouse with original floors, that matters.”</p><div class="who"><b>Rosa D.</b> · Hampden</div></div><div class="review"><div class="top"><span class="stars" aria-label="5 out of 5">★★★★★</span><span class="sample">Sample review</span></div><p>“Got the sewer camera video on a USB stick, took it to another plumber for a second opinion, and came back to Harbor Line. Honest diagnosis.”</p><div class="who"><b>Kevin O.</b> · Towson</div></div></div>
+</div></section>
+<section id="area" style="padding-top:0"><div class="wrap area">
+  <div><span class="eyebrow">Service area</span><h2>Baltimore City & County.</h2><p class="lede">From Federal Hill rowhouses to Towson split-levels. If you’re inside the Beltway or close to it, we’ll come out.</p><ul class="towns"><li>Canton<span>21224</span></li><li>Fells Point<span>21231</span></li><li>Federal Hill<span>21230</span></li><li>Hampden<span>21211</span></li><li>Roland Park<span>21210</span></li><li>Towson<span>21204</span></li><li>Parkville<span>21234</span></li><li>Dundalk<span>21222</span></li><li>Lutherville<span>21093</span></li><li>Catonsville<span>21228</span></li></ul><p class="area-note">Emergency calls inside the Beltway: arrival within about 90 minutes.</p></div>
+  <img src="https://images.pexels.com/photos/32588548/pexels-photo-32588548.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Plumber in a blue uniform tightening a pipe with a wrench" loading="lazy">
+</div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq">
+  <div><span class="eyebrow">FAQ</span><h2>Good to know.</h2><p class="lede">Answers to the questions we get on almost every call.</p></div>
+  <div><details open><summary>Where is my main water shutoff?</summary><p>In most Baltimore rowhouses it’s in the basement on the front wall, where the line comes in from the street. Find it before you need it. We’ll tag it for free on any visit.</p></details><details><summary>How much does a water heater replacement cost?</summary><p>A standard 40–50 gallon gas tank usually runs $1,650–$2,400 installed with the permit. Tankless costs more. You get an exact price before we start.</p></details><details><summary>Do you charge for estimates?</summary><p>Estimates for planned work like repiping or water heaters are free. Service calls for a problem have a $79 trip fee, applied to the repair.</p></details><details><summary>Can you work with old cast-iron and galvanized pipe?</summary><p>Yes, most of our work is in houses built before 1950. We’ll tell you which sections are worth replacing now and which can wait.</p></details><details><summary>What counts as an emergency?</summary><p>Active leaks you can’t shut off, sewage backing up, or no water at all. For anything else, an appointment the next day is usually cheaper.</p></details></div>
+</div></section>
+<section class="quote" id="quote"><div class="wrap quote-grid">
+  <div><span class="eyebrow">Get a quote</span><h2>What’s going on?</h2><p class="lede">Tell us what you need and we’ll text back a time window, usually within the hour during business hours.</p>
+    <ul class="contact-list"><li><b>Phone (fictional)</b>(410) 555-0119</li><li><b>Hours</b>Mon–Fri 7 AM–6 PM, Sat 8–2 · on-call 24/7</li><li><b>Office</b>Canton, Baltimore, MD (fictional address)</li></ul></div>
+  <form class="q" onsubmit="return false" aria-label="Demo quote form, does not submit">
+    <label>Full name<input placeholder="Jordan Ellis"></label>
+    <label>Phone<input placeholder="(410) 555-0100"></label>
+    <label>Email<input placeholder="you@example.com"></label>
+    <label>ZIP code<input placeholder="21224"></label>
+    <label class="full">Type of job<select><option>Leak or burst pipe</option><option>Water heater</option><option>Clogged drain</option><option>Sewer line</option><option>Repiping estimate</option><option>Fixture install</option></select></label>
+    <label class="full">Details<textarea placeholder="Where is it, how long has it been happening, photos you can text us later…"></textarea></label>
+    <div class="form-note">Demo form: nothing you type here is sent or stored.</div>
+    <button class="btn btn-primary full" type="button">Send my request</button>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1f5c4a"/><path d="M9 12h9a4 4 0 0 1 4 4v9" fill="none" stroke="#f5f2eb" stroke-width="3.2"/><path d="M17.5 27.5c2.5 0 4.5-1.6 4.5-4" fill="none" stroke="#8fd1b5" stroke-width="0"/><circle cx="22" cy="26.5" r="1.8" fill="#8fd1b5"/></svg><div><b>Harbor Line Plumbing</b><small>Baltimore · since 1998 (fictional)</small></div></a><p style="margin-top:16px;max-width:320px">Residential plumbing for Baltimore’s old houses. A fictional company created as a website design demo.</p></div>
+    <div><h4>Visit (fictional)</h4><ul><li>Canton, Baltimore, MD (fictional address)</li><li>(410) 555-0119</li><li>Mon–Fri 7 AM–6 PM, Sat 8–2 · on-call 24/7</li></ul></div>
+    <div class="credits"><h4>Photo credits</h4><ul><li>Hero: <a href="https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/">“Professional Plumber Installing a Radiator Pipe”</a> by Sergei Starostin on Pexels</li><li>How we work: <a href="https://www.pexels.com/photo/a-person-holding-brown-doorknob-7220892/">“A Person Holding Brown Doorknob (pipe under sink)”</a> by cottonbro studio on Pexels</li><li>Service area: <a href="https://www.pexels.com/photo/plumber-repairing-pipe-with-wrench-indoors-32588548/">“Plumber Repairing Pipe with Wrench Indoors”</a> by Bulat843 on Pexels</li></ul><p style="margin-top:10px">All photos are free to use under the <a href="https://www.pexels.com/license/">Pexels License</a>.</p></div>
+  </div>
+  <div class="legal"><span>Demo website · Harbor Line Plumbing is a fictional business. Any resemblance to a real company is a coincidence.</span><span>Design sample by Kevo Agency</span></div>
+</div></footer>
+<a class="launcher" href="#receptionist"><i></i><span>Leak? Chat now</span><em>Demo</em></a>
+</body></html>
